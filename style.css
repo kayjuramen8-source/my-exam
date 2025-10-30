@@ -1,0 +1,125 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.text{
+    background-color: blue;
+    border: 2px solid red;
+    border-radius: 23px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 0px;
+}
+.sarlavha{
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.img{
+    text-align: center;
+}
+.img-m{
+    width: 600px;
+    height: 300px;
+}
+.text-m{
+    background-color: yellow;
+    color: green;
+    padding: 4px;
+    margin-bottom: 10px;
+}
+.video{
+    text-align: center;
+    margin-top: 30px;
+}
+.text-v{
+    background-color: yellow;
+    color: green;
+    padding: 4px;
+    margin-bottom: 15px;
+}
+.tx-p{
+    margin: 20px 10px;
+}
+.harp2{
+    background-color: yellow;
+}
+.harp{
+    color: red;
+    font-style:oblique;
+}
+.m-v{
+    border-radius: 12px;
+    width: 80%;
+}
+.comment{
+    margin-top: 40px;
+}
+.text-com{
+    color: green;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.com{
+    display: inline-block;
+    width: 80%;
+    padding: 4px;
+    margin-left: 5px;
+}
+.tan{
+    margin-top: 40px;
+    margin-left: 10px;
+}
+.text-t{
+    color: green;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.but{
+    width: 200px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    border: none;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.mal{
+    margin-top: 50px;
+}
+.tab, tr, td{
+    border: 2px solid white;
+    border-collapse: collapse;    
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+.text-mal{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.y{
+    background-color: green;
+}
+.k{
+    background-color: blue;
+}
+.q{
+  background-color: red;
+}
+.b{
+    background-color: black;
+}
+.up{
+    color: green;
+}
+.tab{
+    margin: 10px;
+    width: 80%;
+}
+
+
